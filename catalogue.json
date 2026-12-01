@@ -1,0 +1,20 @@
+{
+  "teachers": [
+    {"_id":"elliot","firstName":"Elliot","lastName":"Brown"},
+    {"_id":"yasmin","firstName":"Yasmin","lastName":"Rahman"},
+    {"_id":"sophie","firstName":"Sophie","lastName":"Wells"},
+    {"_id":"reece","firstName":"Reece","lastName":"Martin"}
+  ],
+  "lessons": [
+    {"_id":"birdwatching","topic":"Birdwatching","location":"Highgate Woods","price":12,"space":5,"category":"Outdoors","teacher":"elliot"},
+    {"_id":"sewing","topic":"Machine Sewing","location":"Camden Craft Room","price":19,"space":5,"category":"Making","teacher":"yasmin"},
+    {"_id":"ukulele","topic":"Ukulele Circle","location":"Kentish Town Music Room","price":17,"space":5,"category":"Performance","teacher":"reece"},
+    {"_id":"microscopy","topic":"Microscope Lab","location":"Camden Science Lab","price":15,"space":5,"category":"Science","teacher":"sophie"},
+    {"_id":"juggling","topic":"Juggling Basics","location":"Kentish Town Hall","price":11,"space":5,"category":"Performance","teacher":"reece"},
+    {"_id":"orienteering","topic":"Orienteering","location":"Highgate Woods","price":14,"space":5,"category":"Outdoors","teacher":"elliot"},
+    {"_id":"woodwork","topic":"Woodwork Basics","location":"Camden Workshop","price":24,"space":5,"category":"Making","teacher":"yasmin"},
+    {"_id":"astronomy","topic":"Astronomy Club","location":"Camden Science Lab","price":18,"space":5,"category":"Science","teacher":"sophie"},
+    {"_id":"weaving","topic":"Hand Weaving","location":"Camden Craft Room","price":16,"space":5,"category":"Making","teacher":"yasmin"},
+    {"_id":"skating","topic":"Skateboarding","location":"Cantelowes Skatepark","price":13,"space":5,"category":"Outdoors","teacher":"elliot"}
+  ]
+}
